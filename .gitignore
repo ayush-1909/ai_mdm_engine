@@ -1,0 +1,13 @@
+# Python caches and environments
+__pycache__/
+venv/
+.pytest_cache/
+
+# Secrets and local configurations
+.env
+
+# Database files
+*.sqlite3
+
+# OS files
+.DS_Store
